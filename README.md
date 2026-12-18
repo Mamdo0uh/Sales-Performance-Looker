@@ -1,4 +1,4 @@
-#  Sales Performance Dashboard (Looker Studio)
+#  Sales Performance Analytics (Looker Studio)
 
 End-to-end Retail Sales & Geographic Analytics project using **SQL**, **Excel**, and **Looker Studio** to analyze sales operations, order revenues, costs, regional distribution across Egypt, and footwear product performance.
 
