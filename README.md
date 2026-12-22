@@ -8,7 +8,6 @@ End-to-end Retail Sales & Geographic Analytics project using **SQL**, **Excel**,
 
 ## Dashboard Preview
 
-<!-- ضع هنا رابط/مسار الصورة النهائية للداشبورد (مثال: ./Sales%20Performance%20Overview.png) -->
 ![Sales Performance Overview](./Sales%20Performance%20Overview.png)
 
 ---
@@ -58,6 +57,7 @@ Governed Delivery (Unlisted View-Only link, copy/download disabled, PDF export)
 | **Selling Price / Unit** | Average realized price per unit by governorate/product | Highlights pricing power and regional margin variance |
 
 ---
+![Operations & Product Deep Dive](Operations & Product Deep Dive.png)
 
 ## Analytical Breakdown & Visual Modules
 
