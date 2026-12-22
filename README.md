@@ -57,7 +57,8 @@ Governed Delivery (Unlisted View-Only link, copy/download disabled, PDF export)
 | **Selling Price / Unit** | Average realized price per unit by governorate/product | Highlights pricing power and regional margin variance |
 
 ---
-![Operations & Product Deep Dive](./Operations & Product Deep Dive.png)
+![Operations & Product Deep Dive](./Operations%20%26%20Product%20Deep%20Dive.png)
+
 
 ## Analytical Breakdown & Visual Modules
 
